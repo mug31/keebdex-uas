@@ -4,8 +4,8 @@ Aplikasi mobile Flutter yang menampilkan katalog keyboard custom beserta
 spesifikasinya. Seluruh data diambil langsung dari **QMK Keyboards API**
 saat aplikasi dijalankan; tidak ada data yang ditanam di dalam kode.
 
-Dikerjakan sebagai tugas Ujian Tengah Semester mata kuliah Pemrograman
-Mobile.
+Dikerjakan sebagai tugas Ujian Akhir Semester mata kuliah Pemrograman Mobile:
+pengembangan aplikasi dari tugas UTS dengan menambahkan halaman Favorit.
 
 | | |
 |---|---|
@@ -44,10 +44,10 @@ https://www.figma.com/design/Y7X8yN2RVf55LEwUIMVYaI
 
 ## Laporan
 
-Laporan lengkap dalam format PDF, memuat perancangan antarmuka, implementasi,
-serta penjelasan pengambilan dan pengolahan data dari API.
+Laporan UAS dalam format PDF, memuat perancangan antarmuka, implementasi halaman
+Favorit beserta integrasinya, dan hasil pengujian aplikasi.
 
-https://drive.google.com/file/d/1qi1p6P3OM_eB8XiGrEAYuicgzbPk7yVO/view?usp=sharing
+https://drive.google.com/file/d/1Ob-32Z_soN-mBrCbTnU6TdVtwJ-gZzTW/view?usp=sharing
 
 ## Daftar halaman
 
