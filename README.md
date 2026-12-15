@@ -154,7 +154,7 @@ yang memuat seluruh halaman aplikasi termasuk halaman favorit.
 **Berkas APK**
 
 Build release Android tersedia di halaman rilis:
-https://github.com/mug31/keebdex/releases/tag/uas-favorit
+https://github.com/mug31/keebdex-uas/releases/tag/uas-favorit
 (`keebdex-uas.apk`, ±48 MB)
 
 ## Struktur proyek
@@ -191,8 +191,8 @@ halaman hanya berurusan dengan objek model, bukan dengan JSON mentah.
 Dibutuhkan Flutter SDK 3.47 atau lebih baru.
 
 ```bash
-git clone https://github.com/mug31/keebdex.git
-cd keebdex
+git clone https://github.com/mug31/keebdex-uas.git
+cd keebdex-uas
 flutter pub get
 flutter run
 ```
@@ -215,7 +215,7 @@ flutter test
 
 Berkas pemasangan Android (release) tersedia di halaman rilis:
 
-https://github.com/mug31/keebdex/releases/latest
+https://github.com/mug31/keebdex-uas/releases/latest
 
 ## Paket yang dipakai
 
