@@ -188,7 +188,7 @@ halaman hanya berurusan dengan objek model, bukan dengan JSON mentah.
 
 ## Cara menjalankan
 
-Dibutuhkan Flutter SDK 3.47 atau lebih baru.
+Dibutuhkan Flutter SDK 3.50.1 atau lebih baru (Dart 3.13 ke atas).
 
 ```bash
 git clone https://github.com/mug31/keebdex-uas.git
@@ -221,7 +221,7 @@ https://github.com/mug31/keebdex-uas/releases/latest
 
 | Paket | Versi | Kegunaan |
 |---|---|---|
-| `http` | ^1.5.0 | Permintaan GET ke QMK Keyboards API |
+| `http` | ^1.6.0 | Permintaan GET ke QMK Keyboards API |
 | `google_fonts` | ^9.0.0 | Huruf Inter untuk antarmuka dan JetBrains Mono untuk nilai teknis |
 | `cupertino_icons` | ^1.0.8 | Set ikon bawaan |
 | `shared_preferences` | ^2.5.6 | Menyimpan daftar favorit di perangkat |
